@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0D1117,50:1F6FEB,100:8957E5&text=Yohanis%20Kefyalew&fontColor=FFFFFF&fontSize=52&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20AI%20%26%20Automation&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Yohanis Kefyalew banner" />
 
-<!-- Animated typing line -->
+
 <a href="https://yohanisdev.github.io/">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Building+practical+digital+solutions;3rd-year+CS+student+at+Jimma+University;Full-stack+%7C+Node.js+%7C+Python+%7C+React;Exploring+ML+%26+AI+agents;Build.+Responsive.+and.+Animated.+Web" alt="Typing animation" />
 </a>
