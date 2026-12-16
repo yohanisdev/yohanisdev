@@ -111,7 +111,7 @@ I enjoy turning ideas into working software. My projects include an e-commerce p
 
 <br/>
 
-## 🐍 Contribution Snake
+##  Contribution Snake
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/yohanisdev/yohanisdev/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake" />
@@ -119,7 +119,7 @@ I enjoy turning ideas into working software. My projects include an e-commerce p
 
 <br/>
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I'm open to internships, collaborations, and projects where I can build something useful.
 
