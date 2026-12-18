@@ -50,7 +50,7 @@ I enjoy turning ideas into working software. My projects include an e-commerce p
 
 <br/>
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 <table>
   <tr>
