@@ -34,7 +34,7 @@ I enjoy turning ideas into working software. My projects include an e-commerce p
 
 <br/>
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 
