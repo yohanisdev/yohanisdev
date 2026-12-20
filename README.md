@@ -69,7 +69,7 @@ I enjoy turning ideas into working software. My projects include an e-commerce p
       <img src="https://img.shields.io/badge/Database-4479A1?style=flat-square&logo=mysql&logoColor=white" />
     </td>
     <td width="33%" valign="top">
-      <h3>🏫 CampusFix</h3>
+      <h3> CampusFix</h3>
       <p>Students report campus problems; administrators manage and respond to them.</p>
       <a href="https://github.com/yohanisdev/CampusFix">
         <img src="https://img.shields.io/badge/View_Repo-181717?style=flat-square&logo=github&logoColor=white" />
