@@ -19,7 +19,7 @@
 
 <br/>
 
-## 👨‍💻 About Me
+##  About Me
 
 ```js
 const yohanis = {
